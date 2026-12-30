@@ -155,13 +155,6 @@ nav.scrolled{background:rgba(8,8,10,.82);backdrop-filter:blur(14px) saturate(1.2
   60%{opacity:1;filter:blur(0) drop-shadow(0 18px 50px rgba(201,162,39,.34))}
   100%{opacity:1;transform:none;filter:drop-shadow(0 18px 50px rgba(201,162,39,.30))}
 }
-.sheen{
-  position:absolute;inset:0;pointer-events:none;
-  background:linear-gradient(115deg,transparent 38%,rgba(255,255,255,.42) 50%,transparent 62%);
-  -webkit-mask:url(logo.png) center/contain no-repeat;mask:url(logo.png) center/contain no-repeat;
-  opacity:0;animation:sheen 4.6s var(--ease) 1.3s 1 forwards;mix-blend-mode:screen;
-}
-@keyframes sheen{0%{opacity:0;transform:translateX(-40%)}25%{opacity:.9}60%{opacity:0;transform:translateX(40%)}100%{opacity:0}}
 .hero h1{
   font-size:clamp(38px,7.4vw,96px);letter-spacing:-.01em;line-height:1.08;margin-top:6px;
   background:linear-gradient(100deg,#fffdf6 0%,#f4e6bf 26%,#fffdf8 40%,#f4e6bf 56%,#c9a227 100%);
@@ -466,7 +459,6 @@ footer{border-top:1px solid var(--line2);background:#070709;padding-block:46px 3
     <p class="eyebrow rv" style="--d:.1s" data-en="Law Office · Legal Services">مكتب محاماة · للخدمات القانونية</p>
     <div class="logo-stage rv" style="--d:.25s">
       <img class="hero-logo" id="heroLogo" src="logo.png" alt="شعار مكتب المحامي محمد حسام الدين">
-      <span class="sheen"></span>
     </div>
     <h1 class="rv-mask" style="--d:.4s"><span data-en="Mohamed Hossam El-Din">محمد حسام الدين</span></h1>
     <p class="hero-sub rv" style="--d:.6s" data-en="Attorney &amp; legal counsel. A clear opinion, a file read in full, and follow-up until the matter is settled.">
