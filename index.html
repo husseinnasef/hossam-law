@@ -477,8 +477,8 @@ footer{border-top:1px solid var(--line2);background:#070709;padding-block:46px 3
 
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>محمد حسام الدين</span><span>المحامي</span><span>للخدمات القانونية</span><span>استشارة عبر واتساب</span><span>٠١٢٧ ٤٢٦ ٠٤٢٩</span>
-    <span>محمد حسام الدين</span><span>المحامي</span><span>للخدمات القانونية</span><span>استشارة عبر واتساب</span><span>٠١٢٧ ٤٢٦ ٠٤٢٩</span>
+    <span data-en="Mohamed Hossam El-Din">محمد حسام الدين</span><span data-en="Attorney at law">المحامي</span><span data-en="Legal services">للخدمات القانونية</span><span data-en="Consultation on WhatsApp">استشارة عبر واتساب</span><span data-en="0127 426 0429">٠١٢٧ ٤٢٦ ٠٤٢٩</span>
+    <span data-en="Mohamed Hossam El-Din">محمد حسام الدين</span><span data-en="Attorney at law">المحامي</span><span data-en="Legal services">للخدمات القانونية</span><span data-en="Consultation on WhatsApp">استشارة عبر واتساب</span><span data-en="0127 426 0429">٠١٢٧ ٤٢٦ ٠٤٢٩</span>
   </div>
 </div>
 
@@ -841,6 +841,7 @@ footer{border-top:1px solid var(--line2);background:#070709;padding-block:46px 3
       var v = el.getAttribute('data-en');
       if(!en){ el.innerHTML = el.__ar; return; }
       if(v.indexOf('<') > -1){ el.innerHTML = v; return; }
+      if(el.children.length && !el.querySelector('[data-en]')){ el.innerHTML = v; return; }
       var nodes = Array.prototype.slice.call(el.childNodes);
       var t = null;
       for(var i=0;i<nodes.length;i++){ if(nodes[i].nodeType===3 && nodes[i].textContent.trim()){ t = nodes[i]; break; } }
